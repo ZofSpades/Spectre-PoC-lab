@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="354" viewBox="0 0 846 354" font-family="monospace" font-size="11">
+<rect width="846" height="354" fill="#ffffff"/>
+<text x="56" y="20" font-size="14" font-weight="bold" fill="#111">Spectre leak: votes per byte (results/defenses-none.csv)</text>
+<text x="56" y="37" fill="#555">39 bytes, 500 trials per byte, top vote 108. Green = guess is correct, red = miss.</text>
+<line x1="56" y1="308.0" x2="830" y2="308.0" stroke="#e2e2e2" stroke-width="1"/>
+<text x="48" y="312.0" text-anchor="end" fill="#555">0</text>
+<line x1="56" y1="256.0" x2="830" y2="256.0" stroke="#e2e2e2" stroke-width="1"/>
+<text x="48" y="260.0" text-anchor="end" fill="#555">32</text>
+<line x1="56" y1="204.0" x2="830" y2="204.0" stroke="#e2e2e2" stroke-width="1"/>
+<text x="48" y="208.0" text-anchor="end" fill="#555">64</text>
+<line x1="56" y1="152.0" x2="830" y2="152.0" stroke="#e2e2e2" stroke-width="1"/>
+<text x="48" y="156.0" text-anchor="end" fill="#555">96</text>
+<line x1="56" y1="100.0" x2="830" y2="100.0" stroke="#e2e2e2" stroke-width="1"/>
+<text x="48" y="104.0" text-anchor="end" fill="#555">128</text>
+<line x1="56" y1="48.0" x2="830" y2="48.0" stroke="#e2e2e2" stroke-width="1"/>
+<text x="48" y="52.0" text-anchor="end" fill="#555">160</text>
+<line x1="56" y1="48" x2="56" y2="308" stroke="#333"/>
+<line x1="56" y1="308" x2="830" y2="308" stroke="#333"/>
+<rect x="56" y="241.4" width="14" height="66.6" fill="#2e8b57"><title>byte 1: votes=41/500 guess=0x68 OK</title></rect>
+<text x="63.0" y="324" text-anchor="middle" fill="#555">1</text>
+<rect x="76" y="267.4" width="14" height="40.6" fill="#2e8b57"><title>byte 2: votes=25/500 guess=0x65 OK</title></rect>
+<rect x="96" y="249.5" width="14" height="58.5" fill="#2e8b57"><title>byte 3: votes=36/500 guess=0x20 OK</title></rect>
+<rect x="116" y="239.8" width="14" height="68.2" fill="#2e8b57"><title>byte 4: votes=42/500 guess=0x4d OK</title></rect>
+<rect x="136" y="217.0" width="14" height="91.0" fill="#2e8b57"><title>byte 5: votes=56/500 guess=0x61 OK</title></rect>
+<rect x="156" y="280.4" width="14" height="27.6" fill="#2e8b57"><title>byte 6: votes=17/500 guess=0x67 OK</title></rect>
+<text x="163.0" y="324" text-anchor="middle" fill="#555">6</text>
+<rect x="176" y="264.1" width="14" height="43.9" fill="#2e8b57"><title>byte 7: votes=27/500 guess=0x69 OK</title></rect>
+<rect x="196" y="228.4" width="14" height="79.6" fill="#2e8b57"><title>byte 8: votes=49/500 guess=0x63 OK</title></rect>
+<rect x="216" y="161.8" width="14" height="146.2" fill="#2e8b57"><title>byte 9: votes=90/500 guess=0x20 OK</title></rect>
+<rect x="236" y="220.2" width="14" height="87.8" fill="#2e8b57"><title>byte 10: votes=54/500 guess=0x57 OK</title></rect>
+<rect x="256" y="221.9" width="14" height="86.1" fill="#2e8b57"><title>byte 11: votes=53/500 guess=0x6f OK</title></rect>
+<text x="263.0" y="324" text-anchor="middle" fill="#555">11</text>
+<rect x="276" y="132.5" width="14" height="175.5" fill="#2e8b57"><title>byte 12: votes=108/500 guess=0x72 OK</title></rect>
+<rect x="296" y="140.6" width="14" height="167.4" fill="#2e8b57"><title>byte 13: votes=103/500 guess=0x64 OK</title></rect>
+<rect x="316" y="189.4" width="14" height="118.6" fill="#2e8b57"><title>byte 14: votes=73/500 guess=0x73 OK</title></rect>
+<rect x="336" y="273.9" width="14" height="34.1" fill="#2e8b57"><title>byte 15: votes=21/500 guess=0x20 OK</title></rect>
+<rect x="356" y="251.1" width="14" height="56.9" fill="#2e8b57"><title>byte 16: votes=35/500 guess=0x61 OK</title></rect>
+<text x="363.0" y="324" text-anchor="middle" fill="#555">16</text>
+<rect x="376" y="262.5" width="14" height="45.5" fill="#2e8b57"><title>byte 17: votes=28/500 guess=0x72 OK</title></rect>
+<rect x="396" y="260.9" width="14" height="47.1" fill="#2e8b57"><title>byte 18: votes=29/500 guess=0x65 OK</title></rect>
+<rect x="416" y="264.1" width="14" height="43.9" fill="#2e8b57"><title>byte 19: votes=27/500 guess=0x20 OK</title></rect>
+<rect x="436" y="262.5" width="14" height="45.5" fill="#2e8b57"><title>byte 20: votes=28/500 guess=0x53 OK</title></rect>
+<rect x="456" y="278.8" width="14" height="29.2" fill="#2e8b57"><title>byte 21: votes=18/500 guess=0x71 OK</title></rect>
+<text x="463.0" y="324" text-anchor="middle" fill="#555">21</text>
+<rect x="476" y="275.5" width="14" height="32.5" fill="#2e8b57"><title>byte 22: votes=20/500 guess=0x75 OK</title></rect>
+<rect x="496" y="280.4" width="14" height="27.6" fill="#2e8b57"><title>byte 23: votes=17/500 guess=0x65 OK</title></rect>
+<rect x="516" y="277.1" width="14" height="30.9" fill="#2e8b57"><title>byte 24: votes=19/500 guess=0x61 OK</title></rect>
+<rect x="536" y="278.8" width="14" height="29.2" fill="#2e8b57"><title>byte 25: votes=18/500 guess=0x6d OK</title></rect>
+<rect x="556" y="280.4" width="14" height="27.6" fill="#2e8b57"><title>byte 26: votes=17/500 guess=0x69 OK</title></rect>
+<text x="563.0" y="324" text-anchor="middle" fill="#555">26</text>
+<rect x="576" y="275.5" width="14" height="32.5" fill="#2e8b57"><title>byte 27: votes=20/500 guess=0x73 OK</title></rect>
+<rect x="596" y="282.0" width="14" height="26.0" fill="#2e8b57"><title>byte 28: votes=16/500 guess=0x68 OK</title></rect>
+<rect x="616" y="275.5" width="14" height="32.5" fill="#2e8b57"><title>byte 29: votes=20/500 guess=0x20 OK</title></rect>
+<rect x="636" y="262.5" width="14" height="45.5" fill="#2e8b57"><title>byte 30: votes=28/500 guess=0x4f OK</title></rect>
+<rect x="656" y="280.4" width="14" height="27.6" fill="#2e8b57"><title>byte 31: votes=17/500 guess=0x73 OK</title></rect>
+<text x="663.0" y="324" text-anchor="middle" fill="#555">31</text>
+<rect x="676" y="269.0" width="14" height="39.0" fill="#2e8b57"><title>byte 32: votes=24/500 guess=0x73 OK</title></rect>
+<rect x="696" y="267.4" width="14" height="40.6" fill="#2e8b57"><title>byte 33: votes=25/500 guess=0x69 OK</title></rect>
+<rect x="716" y="218.6" width="14" height="89.4" fill="#2e8b57"><title>byte 34: votes=55/500 guess=0x66 OK</title></rect>
+<rect x="736" y="252.8" width="14" height="55.2" fill="#2e8b57"><title>byte 35: votes=34/500 guess=0x72 OK</title></rect>
+<rect x="756" y="260.9" width="14" height="47.1" fill="#2e8b57"><title>byte 36: votes=29/500 guess=0x61 OK</title></rect>
+<text x="763.0" y="324" text-anchor="middle" fill="#555">36</text>
+<rect x="776" y="256.0" width="14" height="52.0" fill="#2e8b57"><title>byte 37: votes=32/500 guess=0x67 OK</title></rect>
+<rect x="796" y="239.8" width="14" height="68.2" fill="#2e8b57"><title>byte 38: votes=42/500 guess=0x65 OK</title></rect>
+<rect x="816" y="241.4" width="14" height="66.6" fill="#2e8b57"><title>byte 39: votes=41/500 guess=0x2e OK</title></rect>
+<text x="823.0" y="324" text-anchor="middle" fill="#555">39</text>
+<text x="443.0" y="346" text-anchor="middle" fill="#555">byte index</text>
+</svg>
